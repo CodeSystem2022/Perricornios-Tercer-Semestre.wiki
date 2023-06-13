@@ -1,7 +1,12 @@
-# Semana 1
-## Scrum Master: Noelia Romina Ruiz
-### Desde 03/04 al 09/04
 
-* Python
-* JavaScript
-* Java
+1. Python
+ * Proyecto meme
+ * proyecto sandia
+ * protecto nn
+2. JavaScript
+ * Pc mundo
+ * pc planeta
+ * pc jardin
+3. * Java
+ * proyecto perro
+ * Proyecto pc
