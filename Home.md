@@ -23,16 +23,16 @@
 
 ## **JAVASCRIPT**
 
-### 1. [Semana 1]() 
-### 2. [Semana 2]()
-### 3. [Semana 3]()
-### 4. [Semana 4]()
-### 5. [Semana 5]()
-### 6. [Semana 6]()
-### 7. [Semana 7](h)
-### 8. [Semana 8]()
-### 9. [Semana 9]()
-
+### 1. [Semana 1](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/JavaScript/Semana1) 
+### 2. [Semana 2](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/JavaScript/Semana2)
+### 3. [Semana 3](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/JavaScript/Semana3)
+### 4. [Semana 4](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/JavaScript/Semana4)
+### 5. [Semana 5](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/JavaScript/Semana5)
+### 6. [Semana 6](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/JavaScript/Semana6)
+### 7. [Semana 7](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/JavaScript/Semana7)
+### 8. [Semana 8](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/JavaScript/Semana8)
+### 9. [Semana 9](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/JavaScript/Semana9)
+### 10. [Semana 10](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/JavaScript/Semana10)
 ## **JAVA**
 
 ### 1. [Semana 1](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Java/Semana1)
