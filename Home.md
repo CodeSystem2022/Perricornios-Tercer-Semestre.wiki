@@ -18,7 +18,7 @@
 ### 6. [Ejercicios sexta semana-transacciones en postgress y python](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-sexta-semana---Transacciones-en-Postgresql-y-Python)
 ### 7. [Ejercicios septima semana-Capa de datos: Logging y PostgreSQL Parte 1](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Capa-de-datos:-Logging-y-PostgreSQL-Parte-1)
 ### 8. [Ejercicios octava semana-Capa de Datos: Logging y Postgresql Parte 2](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Capa-de-Datos:-Logging-y-Postgresql-Parte-2)
-### 9. [Semana 9 - Capa de Datos con postgresSql (Parte 3) (https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Python/Semana1)] 
+### 9. [Semana 9 - Capa de Datos con postgresSql (Parte 3)](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Python/Semana1)
 ### 10. [Semana 10 - Capa de Datos Parte 3](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Python---Capa-de-Datos-Parte-3)
 
 ## **JAVASCRIPT**
