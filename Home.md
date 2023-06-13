@@ -23,15 +23,15 @@
 
 ## **JAVASCRIPT**
 
-### 1. [Ejercicios primera semana-Ciclos]() 
-### 2. [Ejercicios segunda semana-Arreglos]()
-### 3. [Ejercicios tercera semana-Funciones]()
-### 4. [Ejercicios cuarta semana-Objetos]()
-### 5. [Ejercicios quinta semana-Objetos 2]()
-### 6. [Ejercicios sexta semana-Clases]()
-### 7. [Ejercicios septima semana-Clases segunda parte](h)
-### 8. [Ejercicios octava semana-Static]()
-### 9. [Ejercicios novena semana-Herencia]()
+### 1. [Semana 1]() 
+### 2. [Semana 2]()
+### 3. [Semana 3]()
+### 4. [Semana 4]()
+### 5. [Semana 5]()
+### 6. [Semana 6]()
+### 7. [Semana 7](h)
+### 8. [Semana 8]()
+### 9. [Semana 9]()
 
 ## **JAVA**
 
