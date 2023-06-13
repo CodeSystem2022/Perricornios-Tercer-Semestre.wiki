@@ -9,10 +9,11 @@
 Aca va detallado el contenido de semana 5
 
 <p align="center" width="100%">
-    <img width="66%" src="https://user-images.githubusercontent.com/70241433/233534616-873763cc-bc7f-4754-8f1d-bd36979f60ce.gif"> 
+
 </p>
 
 # Tercer Semestre
+![perricorniospseint](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/assets/92758405/3b2c26b4-28aa-48df-bb01-87f7f38899e8)
 
 ## **JAVASCRIPT**
 
