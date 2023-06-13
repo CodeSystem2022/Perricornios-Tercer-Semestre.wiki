@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![bournout](https://dewey.tailorbrands.com/production/brand_version_mockup_image/707/8410013707_875eceff-931e-45a9-8d0b-3d68f994f615.png?cb=1686624827)
+![bournout](https://dewey.tailorbrands.com/production/brand_version_mockup_image/459/8410049459_05ff301e-4b20-484e-a484-92bca62ef58b.png?cb=1686626106)
 </div>
 
 ## **PYTHON**
