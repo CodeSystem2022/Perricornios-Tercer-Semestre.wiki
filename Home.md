@@ -1,8 +1,5 @@
 # Welcome to the Perricornios-Tercer-Semestre wiki!
 
-
-align="center" width="100%">
-
 # Tercer Semestre
 ![](https://dewey.tailorbrands.com/production/brand_version_mockup_image/450/8410028450_2ffd0f4c-59fa-4ff6-a1d2-a7bdbcd34422.png?cb=1686625319)
 ## **PYTHON**
