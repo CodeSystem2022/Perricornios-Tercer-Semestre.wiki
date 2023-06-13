@@ -1,13 +1,10 @@
 # Welcome to the Perricornios-Tercer-Semestre wiki!
 
 
-<p align="center" width="100%">
-![logo](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/assets/103151514/e41e78df-abc5-48ca-a761-1743ea37e973)
-
-</p>
+align="center" width="100%">
 
 # Tercer Semestre
-
+![](https://dewey.tailorbrands.com/production/brand_version_mockup_image/707/8410013707_875eceff-931e-45a9-8d0b-3d68f994f615.png?cb=1686624827)
 ## **PYTHON**
 
 ### 1. [Semana 1](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Python/Semana1)
