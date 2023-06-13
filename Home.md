@@ -1,6 +1,16 @@
 # Welcome to the Perricornios-Tercer-Semestre wiki!
 
 # Tercer Semestre
+
+<div align="center">
+
+![bournout](https://i.postimg.cc/Rh7VpN52/Alibab.jpg)
+
+## Alibabá y los Programadores
+## Tercer Semestre
+</div>
+
+
 ![](https://dewey.tailorbrands.com/production/brand_version_mockup_image/450/8410028450_2ffd0f4c-59fa-4ff6-a1d2-a7bdbcd34422.png?cb=1686625319)
 ## **PYTHON**
 
