@@ -1,4 +1,4 @@
-# Welcome to the Perricornios-Tercer-Semestre wiki!
+![](https://dewey.tailorbrands.com/production/brand_version_mockup_image/707/8410013707_875eceff-931e-45a9-8d0b-3d68f994f615.png?cb=1686624827)# Welcome to the Perricornios-Tercer-Semestre wiki!
 
 
 <p align="center" width="100%">
