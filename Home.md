@@ -1,12 +1,12 @@
-![](https://dewey.tailorbrands.com/production/brand_version_mockup_image/707/8410013707_875eceff-931e-45a9-8d0b-3d68f994f615.png?cb=1686624827)# Welcome to the Perricornios-Tercer-Semestre wiki!
+# Welcome to the Perricornios-Tercer-Semestre wiki!
 
 
 <p align="center" width="100%">
+![logo](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/assets/103151514/e41e78df-abc5-48ca-a761-1743ea37e973)
 
 </p>
 
 # Tercer Semestre
-![perricorniospseint](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/assets/92758405/3b2c26b4-28aa-48df-bb01-87f7f38899e8)
 
 ## **PYTHON**
 
