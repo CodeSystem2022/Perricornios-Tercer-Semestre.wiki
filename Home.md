@@ -6,8 +6,6 @@
 
 ![bournout](https://dewey.tailorbrands.com/production/brand_version_mockup_image/542/8410031542_34a8bf22-c9fd-4d51-89e3-16fd535b518b.png?cb=1686625432)
 </div>
-## Tercer Semestre
-
 
 ## **PYTHON**
 
