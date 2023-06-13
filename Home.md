@@ -35,12 +35,12 @@
 
 ## **JAVA**
 
-### 1. [Ejercicios primera semana-Proyecto PC-MUNDO]()
-### 2. [Ejercicios segunda semana-Bloque y muchos más]()
-### 3. [Ejercicios tercera semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso]()
-### 4. [Ejercicios cuarta semana-Sobreescritura, Polimorfismo y instanceof.]()
+### 1. [Semana 1](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Java/Semana1)
+### 2. [Semana 2]()
+### 3. [Semana 3]()
+### 4. [Semana 4]()
 ### 5. [Semana 5]()
-### 6. [Ejercicios sexta semana-interfaces.]()
-### 7. [Ejercicios séptima semana-Excepciones y JavaBeans]()
-### 8. [Ejercicios octava semana-Proyecto: CalculadoraUTN]()
+### 6. [Semana 6]()
+### 7. [Semana 7]()
+### 8. [Semana 8]()
 
