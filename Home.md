@@ -4,7 +4,7 @@
 align="center" width="100%">
 
 # Tercer Semestre
-![](https://dewey.tailorbrands.com/production/brand_version_mockup_image/707/8410013707_875eceff-931e-45a9-8d0b-3d68f994f615.png?cb=1686624827)
+![](https://dewey.tailorbrands.com/production/brand_version_mockup_image/450/8410028450_2ffd0f4c-59fa-4ff6-a1d2-a7bdbcd34422.png?cb=1686625319)
 ## **PYTHON**
 
 ### 1. [Semana 1](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Python/Semana1)
