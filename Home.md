@@ -4,14 +4,12 @@
 
 <div align="center">
 
-![bournout](https://i.postimg.cc/Rh7VpN52/Alibab.jpg)
+![bournout](https://dewey.tailorbrands.com/production/brand_version_mockup_image/542/8410031542_34a8bf22-c9fd-4d51-89e3-16fd535b518b.png?cb=1686625432)
 
 ## Alibabá y los Programadores
 ## Tercer Semestre
 </div>
 
-
-![](https://dewey.tailorbrands.com/production/brand_version_mockup_image/450/8410028450_2ffd0f4c-59fa-4ff6-a1d2-a7bdbcd34422.png?cb=1686625319)
 ## **PYTHON**
 
 ### 1. [Semana 1](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Python/Semana1)
