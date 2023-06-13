@@ -35,12 +35,12 @@
 
 ## **JAVA**
 
-### 1. [Ejercicios primera semana-Proyecto PC-MUNDO](https://github.com/CodeSystem2022/chacoDevsTeam-3Sem/wiki/Ejercicio-JAVA-Proyecto-PCMUNDO)
-### 2. [Ejercicios segunda semana-Bloque y muchos más](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-segunda-semana---Bloques-y-muchos-m%C3%A1s.)
-### 3. [Ejercicios tercera semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-tercera-semana---forEach,-Autoboxing,-Unboxing,-Modificadores-de-acceso)
-### 4. [Ejercicios cuarta semana-Sobreescritura, Polimorfismo y instanceof.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-cuarta-semana-Sobreescritura,-Polimorfismo-y-instanceof.)
-### 5. [Semana 5](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Java/Semana5)
-### 6. [Ejercicios sexta semana-interfaces.](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-sexta-semana-interfaces.)
-### 7. [Ejercicios séptima semana-Excepciones y JavaBeans](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-septima-semana-Excepciones-y-JavaBeans)
-### 8. [Ejercicios octava semana-Proyecto: CalculadoraUTN](https://github.com/CodeSystem2022/chacoDevsTeam-3Semestre/wiki/Ejercicios-octava-semana-Proyecto:-CalculadoraUTN)
+### 1. [Ejercicios primera semana-Proyecto PC-MUNDO]()
+### 2. [Ejercicios segunda semana-Bloque y muchos más]()
+### 3. [Ejercicios tercera semana-ForEach, Autoboxing, Unboxing, Modificadores de acceso]()
+### 4. [Ejercicios cuarta semana-Sobreescritura, Polimorfismo y instanceof.]()
+### 5. [Semana 5]()
+### 6. [Ejercicios sexta semana-interfaces.]()
+### 7. [Ejercicios séptima semana-Excepciones y JavaBeans]()
+### 8. [Ejercicios octava semana-Proyecto: CalculadoraUTN]()
 
