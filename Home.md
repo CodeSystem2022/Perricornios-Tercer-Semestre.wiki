@@ -5,7 +5,7 @@
 <div align="center">
 
 ![bournout](https://dewey.tailorbrands.com/production/brand_version_mockup_image/542/8410031542_34a8bf22-c9fd-4d51-89e3-16fd535b518b.png?cb=1686625432)
-
+</div>
 ## Tercer Semestre
 
 
@@ -51,4 +51,3 @@
 ### 8. [Semana 9](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Java/Semana9)
 ### 10. [Semana 10](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Java/Semana10)
 ### 11. [Semana 11](https://github.com/CodeSystem2022/Perricornios-Tercer-Semestre/tree/main/Java/Semana11)
-</div>
